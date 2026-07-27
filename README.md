@@ -34,7 +34,7 @@ governance-frameworks/
 
 ## 📚 Documentação
 
-Checklists de segurança relacionados em [cybersecurity-checklists](https://github.com/vitones123/cybersecurity-checklists).
+Checklists de segurança relacionados em [cybersecurity-checklists](https://github.com/vitorcardoso-ti/cybersecurity-checklists).
 
 ## 🗺️ Roadmap Futuro
 
